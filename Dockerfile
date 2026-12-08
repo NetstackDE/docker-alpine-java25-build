@@ -1,5 +1,5 @@
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.authors="Netstack GmbH"
 LABEL org.opencontainers.image.description="Alpine Linux with OpenJDK 25, Bash and Git"
